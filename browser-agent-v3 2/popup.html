@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BrowserAgent</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">🤖</div>
+  <div>
+    <div class="h-title">BrowserAgent</div>
+    <div class="h-sub">AI browser organizer · Gemini Free</div>
+  </div>
+  <div class="dot red" id="dot"></div>
+</div>
+
+<div id="noKey" class="no-key" style="display:none">
+  <p>Add your Gemini API key in Settings to get started.</p>
+  <button id="btnSettings" class="open-btn">⚙️ Open Settings</button>
+</div>
+
+<div id="main" style="display:none">
+  <div class="section">
+    <div class="sec-label">Actions</div>
+
+    <button class="btn" id="bBM">
+      <span class="ico">🔖</span>
+      <div class="info">
+        <div class="ttl">Organize Bookmarks</div>
+        <div class="sub">Sort all bookmarks into AI folders</div>
+      </div>
+      <span class="arr" id="arrBM">›</span>
+    </button>
+    <div class="result" id="rBM"></div>
+
+    <button class="btn" id="bTB">
+      <span class="ico">📑</span>
+      <div class="info">
+        <div class="ttl">Group Open Tabs</div>
+        <div class="sub">Color-group tabs by topic</div>
+      </div>
+      <span class="arr" id="arrTB">›</span>
+    </button>
+    <div class="result" id="rTB"></div>
+
+    <button class="btn" id="bHX">
+      <span class="ico">📊</span>
+      <div class="info">
+        <div class="ttl">Analyze My Browsing</div>
+        <div class="sub">Weekly productivity insights</div>
+      </div>
+      <span class="arr" id="arrHX">›</span>
+    </button>
+    <div class="result" id="rHX"></div>
+  </div>
+</div>
+
+<div class="footer">
+  <span class="ver">v3.0 · gemini-2.5-flash</span>
+  <button class="flink" id="fSettings">⚙️ Settings</button>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

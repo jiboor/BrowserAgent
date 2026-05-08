@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "BrowserAgent",
+  "version": "3.0",
+  "description": "Free AI browser organizer powered by Gemini.",
+  "permissions": [
+    "bookmarks",
+    "tabs",
+    "history",
+    "storage",
+    "alarms",
+    "notifications",
+    "tabGroups"
+  ],
+  "host_permissions": [
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

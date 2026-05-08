@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>BrowserAgent Settings</title>
+<link rel="stylesheet" href="options.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="hdr">
+    <div class="logo">🤖</div>
+    <div>
+      <h1>BrowserAgent Settings</h1>
+      <div class="sub">Free AI organizer · Gemini 2.5 Flash</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>API KEY</h2>
+    <label for="apiKey">Gemini API Key</label>
+    <input type="password" id="apiKey" placeholder="AIzaSy...">
+    <div class="hint">
+      Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank">aistudio.google.com/apikey</a>
+      &nbsp;·&nbsp; Stored locally, never sent anywhere except Google.
+    </div>
+    <div id="keyStatus" class="key-status"></div>
+  </div>
+
+  <div class="card">
+    <h2>AUTOMATION</h2>
+    <div class="row">
+      <div>
+        <div class="rl">Auto-organize bookmarks daily</div>
+        <div class="rs">Runs once a day in the background</div>
+      </div>
+      <label class="toggle"><input type="checkbox" id="autoOrg"><span class="sl"></span></label>
+    </div>
+    <div class="row">
+      <div>
+        <div class="rl">Show notifications</div>
+        <div class="rs">Alert when auto-organize finishes</div>
+      </div>
+      <label class="toggle"><input type="checkbox" id="notifs"><span class="sl"></span></label>
+    </div>
+  </div>
+
+  <button class="save" id="saveBtn">Save Settings</button>
+  <div id="saveMsg" class="save-msg"></div>
+</div>
+<script src="options.js"></script>
+</body>
+</html>
