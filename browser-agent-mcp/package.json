@@ -1,0 +1,11 @@
+{
+  "name": "browser-agent-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local browser agent extension with an MCP-compatible bridge server.",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js",
+    "mcp": "node server/mcp-server.js"
+  }
+}

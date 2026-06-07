@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Browser Agent MCP</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Browser Agent</h1>
+          <p id="status">Checking local server...</p>
+        </div>
+        <button id="connect" title="Connect to local server">Connect</button>
+      </header>
+
+      <section class="command">
+        <textarea id="command" rows="4" placeholder="Tell the agent what to do in your browser"></textarea>
+        <button id="run">Run</button>
+      </section>
+
+      <section class="tools">
+        <button data-tool="list_tabs">Tabs</button>
+        <button data-tool="active_tab">Active</button>
+        <button data-tool="read_page">Read page</button>
+        <button data-tool="scroll_page">Scroll</button>
+      </section>
+
+      <section class="direct">
+        <input id="url" placeholder="Open URL">
+        <button id="open">Open</button>
+      </section>
+
+      <pre id="output"></pre>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
