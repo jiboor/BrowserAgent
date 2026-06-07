@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Agent MCP",
+  "version": "0.1.0",
+  "description": "Local browser control extension for an MCP-compatible agent.",
+  "permissions": ["activeTab", "tabs", "scripting", "storage"],
+  "host_permissions": ["<all_urls>", "http://127.0.0.1:8765/*"],
+  "action": {
+    "default_title": "Browser Agent MCP",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
